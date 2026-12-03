@@ -42,6 +42,7 @@ The six scenarios covered successful closure, unpaid or unverified payment, miss
 
 ## Explore the evidence
 
+- [Six-page project portfolio](The-Digital-Buzz-PM-Portfolio.pdf)
 - [Detailed case study](CASE-STUDY.md)
 - [Current process map](process/current-process.drawio) and [proposed pilot process map](process/pilot-process.drawio) — open with diagrams.net.
 - [Technician mobile form](evidence/technician-form.jpg), [closure status](evidence/closure-status.jpg), [Drive evidence structure](evidence/drive-structure.jpg) and [daily digest](evidence/daily-digest.jpg).
